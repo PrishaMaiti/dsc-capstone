@@ -12,9 +12,9 @@
 
 | Week | Goal | Deliverable |
 |---|---|---|
-| 1 | Validate the question and the data | Mentor-approved outcome |
+| 1 | Validate the question and the data | Mentor-approved outcome and PNNL review |
 | 2 | Clean the data | County dataset |
-| 3 | Explore and predict burden | First predictions and maps |
+| 3 | Explore burden and decide on prediction | Burden for every county and maps |
 | 4 | Simulate the program | First welfare curve |
 | 5 | Build the welfare surface | Main figures |
 | 6 | Test the result | Final list of results |
@@ -31,6 +31,7 @@
 ### Prisha:
 - [ ] Identify the "so what?" or why should the audience care about the problem
 - [ ] Make sure each dataset included in the project folder has a unique role; nothing should be redundant
+- [ ] Check the coverage, quality and limitations of the PNNL projections for our counties
 
 ### Su:
 - [ ] Identify potential stakeholders who would find our analysis useful
@@ -39,8 +40,9 @@
 
 ### Together
 - [ ] Validate that the custom formula for data-center water burden is a good way to measure county strain
+- [ ] Decide whether the PNNL projections are enough to calculate burden directly, or where our own predictions would add something new
 
-**Done when:** both of us get the same burden table, and the mentor's decision is written in the README.
+**Done when:** both of us get the same burden table, and the mentor's decisions on the outcome and on whether we need our own model are written in the README.
 
 ## Week 2: Clean the data
 
@@ -59,22 +61,22 @@
 
 **Done when:** one command rebuilds the table on both laptops.
 
-## Week 3: Explore and predict burden
+## Week 3: Explore burden and decide on prediction
 
-**Goal:** Know where the burden falls and have a first prediction.
+**Goal:** Know where the burden falls, and only predict what PNNL doesn't already give us.
 
 ### Prisha:
-- [ ] Build a simple baseline prediction to compare against
-- [ ] Train a few models to predict each county's burden
+- [ ] Fill any gaps in PNNL coverage with a simple prediction method
+- [ ] Check whether historical data can support predicting a complementary target, such as freshwater withdrawals or drought severity, and test it against a simple baseline if so
 
 ### Su:
 - [ ] Map and summarize where the burden falls
 - [ ] Draft how we will measure welfare, following Fischer-Abaigar et al.
 
 ### Together
-- [ ] Check that the top predicted counties make sense
+- [ ] Check that the top-burden counties make sense
 
-**Done when:** we know whether our models beat the baseline.
+**Done when:** every county has a burden value, and we've written down which targets (if any) we predict ourselves and why.
 
 ## Week 4: Simulate the program
 
@@ -86,7 +88,7 @@
 
 ### Su:
 - [ ] Implement the welfare measure
-- [ ] Find rough costs for helping a county and for improving predictions
+- [ ] Find rough costs for helping a county and for getting better information
 
 ### Together
 - [ ] Produce the first welfare curve
@@ -112,14 +114,14 @@
 
 ## Week 6: Test the result
 
-**Goal:** Know which conclusions hold, and add one extension.
+**Goal:** Know which conclusions hold when future development is uncertain.
 
 ### Prisha:
 - [ ] Rerun the analysis with different choices of outcome and model
 - [ ] Check whether extreme counties drive the result
 
 ### Su:
-- [ ] Add one extension, such as future water stress or regional differences
+- [ ] Check whether top-priority counties stay on top under alternative development scenarios
 - [ ] Summarize all checks in one table
 
 ### Together
@@ -148,4 +150,4 @@
 
 ## If we only have six weeks
 
-Combine Weeks 6 and 7: keep the main robustness checks and drop the extension.
+Combine Weeks 6 and 7: keep the scenario comparison and the main robustness checks, and drop the rest.
